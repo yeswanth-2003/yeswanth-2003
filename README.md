@@ -1,51 +1,48 @@
-# Hi 👋, I'm Chepuri Yeswanth
+# Hi, I'm Chepuri Yeswanth 👋
 
-### Motivated MERN Stack Developer & Aspiring Cloud/DevOps Engineer
-An entry-level full-stack developer with hands-on internship experience building responsive web applications, working with the AWS Cloud ecosystem, and utilizing Linux environments. 
+**Full-Stack & Forward Deployed Engineer (FDE) Mindset · TypeScript · React · Node.js · MongoDB · AWS / Docker**
 
-> [!NOTE]
-> ### 🎯 Open to Opportunities
-> I am actively seeking entry-level MERN Stack, Web Developer, or Cloud/DevOps roles! Reach out if you're hiring.
+I build production software by working directly with real operators—observing workflows, diagnosing edge cases in the field, and shipping fast, resilient tools from browser to mobile.
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20on%20Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-mu-two-3q8uhuuplt.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chepuri%20Yeswanth-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chepuri-yeswanth/)
+[![Email](https://img.shields.io/badge/Email-chepuriyeswanth27%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chepuriyeswanth27@gmail.com)
 
-## 🛠️ Tech Stack & Skills
-
-- **Frontend:** ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-- **Backend & Database:** ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-- **Cloud & DevOps:** ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-- **OS & Tools:** ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+> **Open to Opportunities:** Seeking **Forward Deployed Engineer (FDE)**, **Full-Stack Engineer**, and **Cloud/DevOps** roles.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Case Study
 
-### 🏥 Medical Appointment System (MERN)
-- Implemented secure JWT authentication and REST APIs.
-- Designed complete modules for users, doctors, and appointment scheduling.
-- Built a fully responsive UI using React and Bootstrap.
-
-### 🔍 Git Repo Search
-- Created a MERN-based application integrated with the GitHub API.
-- Implemented efficient server-side pagination and API routing.
-
-### 💻 NODY 
-- Developed a modern, mobile-first responsive web template using semantic HTML5 and CSS3.
+### 💎 [Jewellery Management System](https://github.com/yeswanth-2003/Jewellery-Management-System) — *Local-First Ledger & Android App*
+Built by shadowing my brother at our family jewellery store for weeks to capture real counter constraints, then directed end-to-end with AI into a production web + Android system:
+- **Offline-First & Multi-Phone Sync:** Instant **Dexie (IndexedDB)** local storage paired with batched **MongoDB Atlas** sync that preserves unsent (`pending`) edits during pulls.
+- **Embedded Node.js Inside Android APK:** Runs `server.ts` locally on `127.0.0.1:38742` via `@capawesome/capacitor-nodejs` with DNS-over-HTTPS `mongodb+srv://` resolution for Android.
+- **Security & Financial Integrity:** Server-enforced module RBAC (Owner vs. Co-owner), `bcryptjs` + salted **PBKDF2-SHA256** (`100,000` iterations), 24-hour hashed DB tokens, **WebAuthn** biometric unlock, NoSQL `$`-key sanitization, and append-only voidable ledger entries.
 
 ---
 
-## 💼 Experience & Training
+## Other Shipped Projects
 
-> [!TIP]
-> ### 💡 Key Highlight
-> Extensive hands-on experience deploying sample applications on AWS EC2/S3 and writing Linux shell scripts.
-
-- **Full Stack Web Development Intern** @ Terrabyte Techmark Solutions *(Aug 2024 – Feb 2025)*
-- **AWS DevOps Training** @ Srish Technologies (Hands-on experience with EC2, S3, IAM, VPC, Lambda, Docker, and Linux Administration)
+| Project | Highlights | Live / Repo |
+|---|---|---|
+| **Developer Portfolio** | Static portfolio containerized with **Nginx + Docker**, automated **GitHub Actions CI/CD** to Docker Hub, and **Vercel** auto-deploy | [Live](https://portfolio-mu-two-3q8uhuuplt.vercel.app) · [Code](https://github.com/yeswanth-2003/Portfolio) |
+| **Git Repo Search** | Full-stack **MERN** app querying the GitHub REST API with **MongoDB** search history and pagination | [Live](https://git-repo-search-five.vercel.app) · [Code](https://github.com/yeswanth-2003/GIT-REPO-SEARCH) |
+| **Medical Appointment UI** | Responsive **React** appointment-booking frontend integrated with a **Node.js / MongoDB** JWT backend | [Live](https://medical-iota-cyan.vercel.app) · [Code](https://github.com/yeswanth-2003/MEDICAL-FRONTEND) |
+| **NODY** | Mobile-first responsive web landing template built with semantic **HTML5** and **CSS3** | [Live](https://nody-pi.vercel.app) · [Code](https://github.com/yeswanth-2003/NODY) |
 
 ---
 
-## 📬 Connect with Me
+## Experience, Training & Background
 
-- 📧 Email: chepuriyeswanth27@gmail.com
-- 📍 Location: Nandyal, India
+- **Full Stack Web Development Intern** — *Terrabyte Techmark Solutions* (Aug 2024 – Feb 2025)
+- **AWS DevOps Training** — *Srish Technologies* (EC2, S3, IAM, VPC, Lambda, Docker, GitHub Actions, Linux Administration)
+- **Education** — Electrical & Electronics Engineering (EEE) Graduate
+
+---
+
+## Core Tech Stack
+
+- **Languages & Frontend:** `TypeScript` `JavaScript` `React 19` `Tailwind CSS` `HTML5` `CSS3` `Dexie (IndexedDB)`
+- **Backend & Databases:** `Node.js` `Express` `MongoDB Atlas` `JWT` `WebAuthn` `REST APIs`
+- **Mobile, Cloud & DevOps:** `Capacitor (Android)` `Docker` `Nginx` `AWS` `GitHub Actions CI/CD` `Linux` `Git`
