@@ -4,7 +4,7 @@
 
 I build production software by working directly with real operators—observing workflows, diagnosing edge cases in the field, and shipping fast, resilient tools from browser to mobile.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20on%20Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-mu-two-3q8uhuuplt.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20on%20Render-000000?style=flat-square&logo=vercel&logoColor=white)](https://chepuri-yeswanth.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chepuri%20Yeswanth-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chepuri-yeswanth/)
 [![Email](https://img.shields.io/badge/Email-chepuriyeswanth27%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chepuriyeswanth27@gmail.com)
 
@@ -26,7 +26,7 @@ Built by shadowing my brother at our family jewellery store for weeks to capture
 
 | Project | Highlights | Live / Repo |
 |---|---|---|
-| **Developer Portfolio** | Static portfolio containerized with **Nginx + Docker**, automated **GitHub Actions CI/CD** to Docker Hub, and **Vercel** auto-deploy | [Live](https://portfolio-mu-two-3q8uhuuplt.vercel.app) · [Code](https://github.com/yeswanth-2003/Portfolio) |
+| **Developer Portfolio** | Static portfolio containerized with **Nginx + Docker**, automated **GitHub Actions CI/CD** to Docker Hub, and **Render** deploy | [Live](https://chepuri-yeswanth.onrender.com) · [Code](https://github.com/yeswanth-2003/Portfolio) |
 | **Git Repo Search** | Full-stack **MERN** app querying the GitHub REST API with **MongoDB** search history and pagination | [Live](https://git-repo-search-five.vercel.app) · [Code](https://github.com/yeswanth-2003/GIT-REPO-SEARCH) |
 | **Medical Appointment UI** | Responsive **React** appointment-booking frontend integrated with a **Node.js / MongoDB** JWT backend | [Live](https://medical-iota-cyan.vercel.app) · [Code](https://github.com/yeswanth-2003/MEDICAL-FRONTEND) |
 | **NODY** | Mobile-first responsive web landing template built with semantic **HTML5** and **CSS3** | [Live](https://nody-pi.vercel.app) · [Code](https://github.com/yeswanth-2003/NODY) |
